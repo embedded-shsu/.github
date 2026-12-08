@@ -1,4 +1,4 @@
-# Embedded Systems SHSU
+# SHSU Embedded Systems Group Project Team
 
 Welcome to the GitHub organization for our embedded systems team project at Sam Houston State University (SHSU)!!
 
@@ -6,7 +6,7 @@ We're Team 4 in **COSC 4347: Embedded System Design and IoT (Fall 2026)**. This 
 
 ## Repository Visibility
 
-Our project repositories will stay **private during the semester**, at least until the relevant project deadlines have passed. After that, we may make them public if the team agrees and the materials are appropriate to share.
+Our project repository is now Public as the semester has ended! Woohoo!
 
 ## Current Project
 
