@@ -1,4 +1,4 @@
-# SHSU Embedded Systems Group Project Team
+# SHSU Embedded Systems Group Project
 
 Welcome to the GitHub organization for our embedded systems team project at Sam Houston State University (SHSU)!!
 
