@@ -2,12 +2,12 @@
 
 Welcome to the GitHub organization for our embedded systems team project at Sam Houston State University (SHSU)!!
 
-We're Team 4 in **COSC 4347: Embedded System Design and IoT (Fall 2026)**. This organization is where we collaborate on code, track our progress, and keep project documentation in one place.
+We were Team 4 in **COSC 4347: Embedded System Design and IoT (Fall 2026)**. We used this organization to collaborate on code, track our progress, and keep our project documentation in one place.
 
 ## Repository Visibility
 
-Our project repository is now Public as the semester has ended! Woohoo!
+Our project repository is now Public since the semester has ended! Woohoo!
 
 ## Current Project
 
-**Encrypted Occupancy Counter:** An embedded system that counts people entering and leaving a space using sensors, microcontrollers, and wireless communication.
+**Encrypted Occupancy Counter:** Our embedded system tracks entries and exits, displays live occupancy, and triggers capacity alerts, all using encrypted wireless communication.
