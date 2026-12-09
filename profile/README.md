@@ -10,4 +10,4 @@ Our project repository is now Public since the semester has ended! Woohoo!
 
 ## Current Project
 
-**Encrypted Occupancy Counter:** Our embedded system tracks entries and exits, displays live occupancy, and triggers capacity alerts, all using encrypted wireless communication.
+**[Encrypted Occupancy Counter](https://github.com/embedded-shsu/encrypted-occupancy-counter):** Our embedded system tracks entries and exits, displays live occupancy, and triggers capacity alerts, all using encrypted wireless communication.
